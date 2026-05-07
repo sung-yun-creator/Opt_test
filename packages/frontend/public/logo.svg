@@ -1,0 +1,8 @@
+<svg width="600" height="180" viewBox="0 0 600 180" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="10" width="580" height="160" rx="40" fill="none" stroke="#2F80ED" stroke-width="10"/>
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle"
+        font-family="Poppins, Pretendard, sans-serif"
+        font-size="80" font-weight="700" fill="#2F80ED">
+    OptFit
+  </text>
+</svg>
